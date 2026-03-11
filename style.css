@@ -18,7 +18,7 @@ body{
 body{
     background: url(./img.1.jpeg);
     background-size: cover;
-    background-position: center;
+    background-position: var(--x) var(--y);
 }
 
 .box{
